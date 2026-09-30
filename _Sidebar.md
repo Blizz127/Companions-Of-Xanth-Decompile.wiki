@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Milestones]]
 * [[Installation and Setup]]
 * [[Controls and Options]]
 * [[Troubleshooting]]
